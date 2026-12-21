@@ -4,10 +4,21 @@ This repository tracks a 99-day MLOps and machine-learning coding journey.
 
 ## Repository layout
 
-- `phase-01/` contains the current set of numbered notebooks and supporting
-  notes.
+- `phase-01/` contains the current set of numbered notebooks, Python modules,
+  and supporting notes (`day-001` through `day_23`).
+- `phase-01/day_22/` covers leakage-free splitting, mean imputation, and
+  standard scaling with unit tests.
+- `phase-01/day_23/` covers regression and binary classification evaluation
+  metrics with unit tests.
 - `day_007.ipynb` is kept at the repository root as an additional practice
   notebook.
+
+## Running Python module tests
+
+```bash
+python -m unittest discover -s phase-01/day_22 -v
+python -m unittest discover -s phase-01/day_23 -v
+```
 
 ## Working with notebooks
 
